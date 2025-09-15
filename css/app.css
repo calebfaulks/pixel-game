@@ -1,0 +1,12 @@
+html, body, main {
+	margin: 0;
+	overflow-x: hidden;
+	padding: 0;
+}
+
+#game-canvas {
+	background: #FFF;
+	display: block;
+	/* height: 100vh; */
+	image-rendering: pixelated;
+}
